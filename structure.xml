@@ -1,0 +1,4 @@
+﻿<Reference Include="{Name}">
+	<HintPath>{Path}</HintPath>
+	<Private>true</Private>
+</Reference>

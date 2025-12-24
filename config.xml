@@ -1,0 +1,9 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<AppConfig xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+	<ScanSourceFolder>C:\Path\To\Your\External\Libs</ScanSourceFolder>
+	<TargetProjectFolder>C:\Path\To\Your\Main\Project</TargetProjectFolder>
+	<Extensions>
+		<string>.dll</string>
+		<string>.exe</string>
+	</Extensions>
+</AppConfig>
